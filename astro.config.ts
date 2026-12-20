@@ -4,7 +4,7 @@ import mdx from '@astrojs/mdx';
 import react from '@astrojs/react';
 
 export default defineConfig({
-  site: 'https://pynotes.example.in',
+  site: 'https://technorsh.github.io',
   integrations: [
     tailwind(),
     mdx(),
